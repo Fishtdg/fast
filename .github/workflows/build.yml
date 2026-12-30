@@ -1,0 +1,57 @@
+name: Build Disc Menu for Windows
+
+on:
+  push:
+    branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    env:
+      CMAKE_GENERATOR: Ninja
+      # Stops official Spotifast updates from replacing this build by themselves.
+      DISC_MENU_BUILD: "1"
+    steps:
+      - name: Keep line endings as they are
+        run: git config --global core.autocrlf false
+      - uses: actions/checkout@v7
+        with:
+          path: disc-menu
+      - name: Get the Spotifast source this patch was made for
+        uses: actions/checkout@v7
+        with:
+          repository: crmne/spotifast
+          ref: 2463f0208de7d80ff35203d95e1f795bebedb42a
+          path: app
+      - name: Apply the chrome patch
+        shell: bash
+        working-directory: app
+        run: git apply --ignore-whitespace ../disc-menu/disc-menu.patch
+      - name: Rust, at the version Spotifast pins
+        working-directory: app
+        run: rustup toolchain install
+      - name: GLEW
+        run: vcpkg install glew:x64-windows-static
+      - uses: ilammy/msvc-dev-cmd@v1
+        with:
+          arch: x64
+      - name: Build
+        working-directory: app
+        run: cargo build --release --target x86_64-pc-windows-msvc
+      - name: Collect the files
+        shell: bash
+        run: |
+          mkdir -p "out"
+          cp app/target/x86_64-pc-windows-msvc/release/spotifast.exe out/
+          cp app/LICENSE app/packaging/spotifast-portable.txt out/
+          cp app/assets/fonts/Michroma-LICENSE.txt "disc-menu/Disc Menu.json" out/
+          ./out/spotifast.exe --version
+      - uses: actions/upload-artifact@v7
+        with:
+          name: disc-menu-windows
+          path: out/
+          if-no-files-found: error
