@@ -1,0 +1,2326 @@
+diff --git a/assets/fonts/Michroma-LICENSE.txt b/assets/fonts/Michroma-LICENSE.txt
+new file mode 100644
+index 0000000..2d0610c
+--- /dev/null
++++ b/assets/fonts/Michroma-LICENSE.txt
+@@ -0,0 +1,93 @@
++Copyright 2011 The Michroma Project Authors (https://github.com/googlefonts/Michroma-font)
++
++This Font Software is licensed under the SIL Open Font License, Version 1.1.
++This license is copied below, and is also available with a FAQ at:
++https://scripts.sil.org/OFL
++
++
++-----------------------------------------------------------
++SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
++-----------------------------------------------------------
++
++PREAMBLE
++The goals of the Open Font License (OFL) are to stimulate worldwide
++development of collaborative font projects, to support the font creation
++efforts of academic and linguistic communities, and to provide a free and
++open framework in which fonts may be shared and improved in partnership
++with others.
++
++The OFL allows the licensed fonts to be used, studied, modified and
++redistributed freely as long as they are not sold by themselves. The
++fonts, including any derivative works, can be bundled, embedded, 
++redistributed and/or sold with any software provided that any reserved
++names are not used by derivative works. The fonts and derivatives,
++however, cannot be released under any other type of license. The
++requirement for fonts to remain under this license does not apply
++to any document created using the fonts or their derivatives.
++
++DEFINITIONS
++"Font Software" refers to the set of files released by the Copyright
++Holder(s) under this license and clearly marked as such. This may
++include source files, build scripts and documentation.
++
++"Reserved Font Name" refers to any names specified as such after the
++copyright statement(s).
++
++"Original Version" refers to the collection of Font Software components as
++distributed by the Copyright Holder(s).
++
++"Modified Version" refers to any derivative made by adding to, deleting,
++or substituting -- in part or in whole -- any of the components of the
++Original Version, by changing formats or by porting the Font Software to a
++new environment.
++
++"Author" refers to any designer, engineer, programmer, technical
++writer or other person who contributed to the Font Software.
++
++PERMISSION & CONDITIONS
++Permission is hereby granted, free of charge, to any person obtaining
++a copy of the Font Software, to use, study, copy, merge, embed, modify,
++redistribute, and sell modified and unmodified copies of the Font
++Software, subject to the following conditions:
++
++1) Neither the Font Software nor any of its individual components,
++in Original or Modified Versions, may be sold by itself.
++
++2) Original or Modified Versions of the Font Software may be bundled,
++redistributed and/or sold with any software, provided that each copy
++contains the above copyright notice and this license. These can be
++included either as stand-alone text files, human-readable headers or
++in the appropriate machine-readable metadata fields within text or
++binary files as long as those fields can be easily viewed by the user.
++
++3) No Modified Version of the Font Software may use the Reserved Font
++Name(s) unless explicit written permission is granted by the corresponding
++Copyright Holder. This restriction only applies to the primary font name as
++presented to the users.
++
++4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
++Software shall not be used to promote, endorse or advertise any
++Modified Version, except to acknowledge the contribution(s) of the
++Copyright Holder(s) and the Author(s) or with their explicit written
++permission.
++
++5) The Font Software, modified or unmodified, in part or in whole,
++must be distributed entirely under this license, and must not be
++distributed under any other license. The requirement for fonts to
++remain under this license does not apply to any document created
++using the Font Software.
++
++TERMINATION
++This license becomes null and void if any of the above conditions are
++not met.
++
++DISCLAIMER
++THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
++EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
++MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
++OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
++COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
++INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
++DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
++FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
++OTHER DEALINGS IN THE FONT SOFTWARE.
+diff --git a/assets/fonts/Michroma.ttf b/assets/fonts/Michroma.ttf
+new file mode 100644
+index 0000000000000000000000000000000000000000..1c25428af91f7d0a969555fd488c375b4928bc5f
+GIT binary patch
+literal 37080
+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
+
+literal 0
+HcmV?d00001
+
+diff --git a/assets/fonts/MichromaExt.ttf b/assets/fonts/MichromaExt.ttf
+new file mode 100644
+index 0000000000000000000000000000000000000000..03db8b1a1bc79d1a32daf0cee032ef9dae97fce8
+GIT binary patch
+literal 33052
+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
+C<pK5p
+
+literal 0
+HcmV?d00001
+
+diff --git a/src/app.rs b/src/app.rs
+index 93dc0cd..f7e3c99 100644
+--- a/src/app.rs
++++ b/src/app.rs
+@@ -17999,7 +17999,8 @@ impl App {
+         self.update.as_ref().map(|release| {
+             crate::updates::offer(
+                 &release.version,
+-                self.settings.update_automatically,
++                // An official update would replace the Disc Menu build.
++                self.settings.update_automatically && option_env!("DISC_MENU_BUILD").is_none(),
+                 self.settings.newest_run.as_deref(),
+             )
+         })
+diff --git a/src/chrome.rs b/src/chrome.rs
+new file mode 100644
+index 0000000..a113a83
+--- /dev/null
++++ b/src/chrome.rs
+@@ -0,0 +1,791 @@
++//! Disc Menu: an early-2000s chrome skin for the whole window.
++//!
++//! It is on while a theme file whose name starts with "Disc Menu" is
++//! selected, so every other theme keeps the ordinary interface. Everything is
++//! painted from meshes; the only textures are the covers themselves.
++
++use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
++
++use egui::{Color32, Mesh, Pos2, Rect, Shape, Stroke, Vec2, pos2, vec2};
++
++/// The theme files that turn the skin on.
++const THEME_PREFIX: &str = "Disc Menu";
++/// Turns per second of a playing disc.
++const SPIN: f32 = 0.10;
++/// The most frames per second a turning disc asks for.
++const SPIN_FPS: u32 = 30;
++
++/// The dark ink used on metal.
++pub const NAVY: Color32 = Color32::from_rgb(0x06, 0x10, 0x4a);
++const RIM: Color32 = Color32::from_rgb(0x4a, 0x62, 0x96);
++const WELL_EDGE: Color32 = Color32::from_rgb(0x2c, 0x46, 0x90);
++const DEEP: Color32 = Color32::from_rgb(0x02, 0x07, 0x27);
++
++static ON: AtomicBool = AtomicBool::new(false);
++static ANGLE: AtomicU32 = AtomicU32::new(0);
++
++pub fn on() -> bool {
++    ON.load(Ordering::Relaxed)
++}
++
++/// Reads the frame's state: the chosen theme, and how far the discs turned.
++/// `fps` is the app's own rate for moving pictures: `None` while the window
++/// is hidden, 0 for the display's rate, and lower out of focus.
++pub fn begin(ctx: &egui::Context, theme: Option<&str>, playing: bool, fps: Option<u32>) {
++    let on = theme.is_some_and(|name| name.starts_with(THEME_PREFIX));
++    if ON.swap(on, Ordering::Relaxed) != on {
++        ctx.request_repaint();
++    }
++    let turning = on && playing && !crate::motion::reduced(ctx);
++    if let Some(fps) = fps.filter(|_| turning) {
++        let angle = turned(
++            f32::from_bits(ANGLE.load(Ordering::Relaxed)),
++            ctx.input(|input| input.stable_dt),
++        );
++        ANGLE.store(angle.to_bits(), Ordering::Relaxed);
++        let fps = if fps == 0 {
++            SPIN_FPS
++        } else {
++            fps.min(SPIN_FPS)
++        };
++        crate::theme::repaint_after(
++            ctx,
++            std::time::Duration::from_secs_f64(1.0 / f64::from(fps)),
++        );
++    }
++}
++
++/// A disc's angle `seconds` later; a long pause does not make it jump.
++fn turned(angle: f32, seconds: f32) -> f32 {
++    use std::f32::consts::TAU;
++    (angle + seconds.clamp(0.0, 0.1) * SPIN * TAU) % TAU
++}
++
++/// The colour at `t` along evenly described stops.
++fn ramp(stops: &[(f32, [u8; 3])], t: f32) -> Color32 {
++    let t = t.clamp(0.0, 1.0);
++    let mut last = stops[0];
++    for &stop in stops {
++        if t <= stop.0 {
++            let span = (stop.0 - last.0).max(1e-4);
++            let mix = ((t - last.0) / span).clamp(0.0, 1.0);
++            let c = |i: usize| {
++                (f32::from(last.1[i]) + (f32::from(stop.1[i]) - f32::from(last.1[i])) * mix) as u8
++            };
++            return Color32::from_rgb(c(0), c(1), c(2));
++        }
++        last = stop;
++    }
++    Color32::from_rgb(last.1[0], last.1[1], last.1[2])
++}
++
++/// Metal seen face on: a bright top, a hard horizon, a soft reflection.
++const FACE: [(f32, [u8; 3]); 6] = [
++    (0.0, [0xff, 0xff, 0xff]),
++    (0.34, [0xd3, 0xe0, 0xf3]),
++    (0.49, [0x8a, 0xa2, 0xc9]),
++    (0.51, [0x6f, 0x89, 0xb6]),
++    (0.70, [0xc3, 0xd4, 0xee]),
++    (1.0, [0xf3, 0xf8, 0xff]),
++];
++/// Metal seen at an angle: bands of light across a frame.
++const FRAME: [(f32, [u8; 3]); 8] = [
++    (0.0, [0xff, 0xff, 0xff]),
++    (0.12, [0xa9, 0xbe, 0xdf]),
++    (0.24, [0xf3, 0xf8, 0xff]),
++    (0.42, [0x81, 0x99, 0xc4]),
++    (0.55, [0xdf, 0xea, 0xfa]),
++    (0.74, [0x93, 0xaa, 0xd0]),
++    (0.88, [0xff, 0xff, 0xff]),
++    (1.0, [0x9f, 0xb4, 0xd6]),
++];
++
++/// Corner radii: top left, top right, bottom right, bottom left.
++pub type Corners = [f32; 4];
++
++/// The skin's signature corner: three round, one tight.
++pub fn corners(radius: f32) -> Corners {
++    [radius, radius, radius, radius * 0.3]
++}
++
++/// Fills a rounded rectangle, each vertex coloured by its place in it.
++fn fill(rect: Rect, radii: Corners, columns: usize, color: impl Fn(f32, f32) -> Color32) -> Shape {
++    let (w, h) = (rect.width(), rect.height());
++    if w <= 0.0 || h <= 0.0 {
++        return Shape::Noop;
++    }
++    let limit = w.min(h) / 2.0;
++    let [tl, tr, br, bl] = radii.map(|r| r.clamp(0.0, limit));
++    let mut rows: Vec<f32> = (0..=20).map(|i| h * i as f32 / 20.0).collect();
++    for stop in [0.34, 0.47, 0.49, 0.51] {
++        rows.push(h * stop);
++    }
++    for i in 0..=8 {
++        let curve = 1.0 - (std::f32::consts::FRAC_PI_2 * i as f32 / 8.0).cos();
++        for r in [tl, tr] {
++            rows.push(r * curve);
++        }
++        for r in [br, bl] {
++            rows.push(h - r * curve);
++        }
++    }
++    rows.sort_by(f32::total_cmp);
++    rows.dedup_by(|a, b| (*a - *b).abs() < 0.05);
++    let inset = |y: f32, top: f32, bottom: f32| {
++        let away = if y < top {
++            top - y
++        } else if y > h - bottom {
++            y - (h - bottom)
++        } else {
++            return 0.0;
++        };
++        let r = if y < top { top } else { bottom };
++        r - (r * r - away * away).max(0.0).sqrt()
++    };
++    let mut mesh = Mesh::default();
++    let stride = columns as u32 + 1;
++    for (row, y) in rows.iter().enumerate() {
++        let left = inset(*y, tl, bl);
++        let right = w - inset(*y, tr, br);
++        for column in 0..=columns {
++            let x = left + (right - left) * column as f32 / columns as f32;
++            mesh.colored_vertex(rect.min + vec2(x, *y), color(x / w, y / h));
++        }
++        if row > 0 {
++            let at = (row as u32 - 1) * stride;
++            for column in at..at + columns as u32 {
++                mesh.add_triangle(column, column + 1, column + stride);
++                mesh.add_triangle(column + 1, column + stride + 1, column + stride);
++            }
++        }
++    }
++    Shape::mesh(mesh)
++}
++
++fn radius(radii: Corners) -> egui::CornerRadius {
++    let [nw, ne, se, sw] = radii.map(|r| r.clamp(0.0, 255.0) as u8);
++    egui::CornerRadius { nw, ne, sw, se }
++}
++
++/// A smooth line round the shape, which also hides the mesh's hard edge.
++fn edge(painter: &egui::Painter, rect: Rect, radii: Corners, width: f32, color: Color32) {
++    painter.rect_stroke(
++        rect,
++        radius(radii),
++        Stroke::new(width, color),
++        egui::StrokeKind::Middle,
++    );
++}
++
++fn glow(painter: &egui::Painter, rect: Rect, radii: Corners, blur: u8, color: Color32) {
++    painter.add(
++        egui::epaint::Shadow {
++            offset: [0, 3],
++            blur,
++            spread: 0,
++            color,
++        }
++        .as_shape(rect, radius(radii)),
++    );
++}
++
++/// Polished metal, as a frame or a bar.
++pub fn metal(painter: &egui::Painter, rect: Rect, radii: Corners) {
++    let lean = rect.height() / rect.width().max(1.0) * 0.45;
++    painter.add(fill(rect, radii, 48, |x, y| {
++        ramp(&FRAME, (x + y * lean) / (1.0 + lean))
++    }));
++    edge(painter, rect, radii, 1.5, Color32::WHITE);
++    edge(painter, rect.expand(1.2), radii.map(|r| r + 1.2), 1.0, RIM);
++}
++
++/// Polished metal lit from above, for small raised parts.
++fn face(painter: &egui::Painter, rect: Rect, radii: Corners, lift: f32) {
++    painter.add(fill(rect, radii, 1, |_, y| {
++        ramp(&FACE, y).lerp_to_gamma(Color32::WHITE, lift)
++    }));
++    edge(painter, rect, radii, 1.5, Color32::WHITE);
++    edge(painter, rect.expand(1.2), radii.map(|r| r + 1.2), 1.0, RIM);
++}
++
++/// A dark screen sunk into the metal.
++pub fn screen(painter: &egui::Painter, rect: Rect, radii: Corners) {
++    painter.add(fill(rect, radii, 1, |_, y| {
++        ramp(
++            &[
++                (0.0, [0x03, 0x0a, 0x36]),
++                (0.10, [0x07, 0x15, 0x58]),
++                (1.0, [0x0b, 0x24, 0x88]),
++            ],
++            y,
++        )
++    }));
++    edge(painter, rect, radii, 2.0, WELL_EDGE);
++    edge(painter, rect.expand(1.4), radii.map(|r| r + 1.4), 1.0, DEEP);
++}
++
++/// A side panel: a metal frame, a title strip with grille lines and lamps,
++/// and a screen for the contents. Returns nothing; the panel's margins leave
++/// the room ([`STRIP`] above, [`BORDER`] round the rest).
++pub fn gadget(ui: &egui::Ui, panel: Rect, title: &str) {
++    let painter = ui.painter().with_clip_rect(panel);
++    let body = panel.shrink2(vec2(4.0, 4.0));
++    painter.rect_filled(panel, 0.0, crate::theme::Palette::dark().window);
++    painter.rect_filled(panel, 0.0, DEEP);
++    metal(&painter, body, corners(20.0));
++    let strip = Rect::from_min_size(body.min, vec2(body.width(), STRIP));
++    let galley = painter.layout_no_wrap(title.to_owned(), title_font(10.5), NAVY);
++    let text = pos2(
++        strip.left() + 16.0,
++        strip.center().y - galley.size().y / 2.0 + 1.0,
++    );
++    let after = text.x + galley.size().x + 12.0;
++    painter.galley(text, galley, NAVY);
++    for lamp in 0..3 {
++        let at = pos2(
++            strip.right() - 18.0 - 15.0 * lamp as f32,
++            strip.center().y + 1.0,
++        );
++        orb(&painter, at, 5.0, Color32::from_rgb(0x2f, 0x6c, 0xff), 1.0);
++    }
++    let lines = strip.right() - 60.0;
++    if lines > after {
++        for line in 0..4 {
++            let y = strip.center().y - 5.0 + 4.0 * line as f32;
++            painter.hline(after..=lines, y, Stroke::new(1.0, RIM));
++            painter.hline(after..=lines, y + 1.0, Stroke::new(1.0, Color32::WHITE));
++        }
++    }
++    let inner = Rect::from_min_max(
++        body.min + vec2(BORDER - 4.0, STRIP),
++        body.max - vec2(BORDER - 4.0, BORDER - 4.0),
++    );
++    screen(&painter, inner, [5.0, 5.0, 14.0, 5.0]);
++}
++
++/// The height of a [`gadget`]'s title strip.
++pub const STRIP: f32 = 28.0;
++/// The metal a [`gadget`] shows round its screen, from the panel's edge.
++pub const BORDER: f32 = 12.0;
++
++/// The player: one long metal console with three screens let into it.
++/// Returns the middle screen, where the visualizer plays.
++pub fn console(ui: &egui::Ui, bar: Rect, side: f32) -> Rect {
++    let painter = ui.painter().with_clip_rect(bar);
++    painter.rect_filled(bar, 0.0, DEEP);
++    let body = bar.shrink2(vec2(4.0, 2.0));
++    metal(&painter, body, [22.0, 22.0, 8.0, 8.0]);
++    let wells = body.shrink2(vec2(8.0, 6.0));
++    let left = Rect::from_min_max(wells.min, pos2(bar.left() + 16.0 + side, wells.bottom()));
++    let right = Rect::from_min_max(pos2(bar.right() - 16.0 - side, wells.top()), wells.max);
++    let middle = Rect::from_min_max(
++        pos2(left.right() + 14.0, wells.top()),
++        pos2(right.left() - 14.0, wells.bottom()),
++    );
++    screen(&painter, left, [16.0, 6.0, 6.0, 5.0]);
++    screen(&painter, middle, [12.0; 4]);
++    screen(&painter, right, [6.0, 16.0, 5.0, 6.0]);
++    // Screws between the screens.
++    for x in [left.right() + 7.0, right.left() - 7.0] {
++        for y in [wells.top() + 9.0, wells.bottom() - 9.0] {
++            painter.circle_filled(pos2(x, y), 3.2, RIM);
++            painter.circle_filled(pos2(x - 0.5, y - 0.7), 2.2, Color32::from_gray(235));
++            painter.line_segment(
++                [pos2(x - 1.6, y + 1.0), pos2(x + 1.2, y - 1.6)],
++                Stroke::new(0.9, RIM),
++            );
++        }
++    }
++    middle.shrink(3.0)
++}
++
++/// The window behind the pages: electric blue light, dots, and streaks.
++pub fn backdrop(ui: &egui::Ui, rect: Rect) {
++    let painter = ui.painter().with_clip_rect(rect);
++    let light = |x: f32, y: f32, cx: f32, cy: f32, size: f32| {
++        let d = ((x - cx).powi(2) + (y - cy).powi(2)).sqrt() / size;
++        (1.0 - d).clamp(0.0, 1.0).powi(2)
++    };
++    painter.add(fill(rect, [0.0; 4], 24, |x, y| {
++        let base = Color32::from_rgb(0x05, 0x0b, 0x34);
++        let blue = Color32::from_rgb(0x1a, 0x4c, 0xf0);
++        let cyan = Color32::from_rgb(0x35, 0xb4, 0xff);
++        base.lerp_to_gamma(blue, 0.85 * light(x, y, 0.75, -0.05, 0.95))
++            .lerp_to_gamma(blue, 0.45 * light(x, y, 0.05, 1.05, 0.7))
++            .lerp_to_gamma(cyan, 0.35 * light(x, y, 0.95, 0.0, 0.4))
++    }));
++    // Two arcs of light, as on a disc's surface.
++    for (radius, width, alpha) in [(0.62, 46.0, 16), (0.80, 18.0, 24), (0.86, 3.0, 60)] {
++        painter.circle_stroke(
++            pos2(rect.right() - rect.width() * 0.1, rect.top() - 60.0),
++            rect.width() * radius,
++            Stroke::new(
++                width,
++                Color32::from_rgba_unmultiplied(0x8a, 0xc8, 0xff, alpha),
++            ),
++        );
++    }
++    // A halftone that fades towards the middle of the page, kept until the
++    // window changes size.
++    let id = egui::Id::unique("chrome-halftone");
++    let kept = ui
++        .ctx()
++        .data(|data| data.get_temp::<(Rect, std::sync::Arc<Mesh>)>(id));
++    if let Some((at, mesh)) = kept
++        && at == rect
++    {
++        painter.add(Shape::Mesh(mesh));
++        return;
++    }
++    let mut mesh = Mesh::default();
++    let step = 13.0;
++    let (columns, rows) = (
++        (rect.width() / step) as usize + 1,
++        (rect.height() / step) as usize + 1,
++    );
++    for row in 0..rows {
++        for column in 0..columns {
++            let at = rect.min + vec2(column as f32 * step + 6.0, row as f32 * step + 6.0);
++            let (x, y) = (
++                (at.x - rect.left()) / rect.width(),
++                (at.y - rect.top()) / rect.height(),
++            );
++            let strength = light(x, y, 1.0, 0.0, 0.75).max(light(x, y, 0.0, 1.0, 0.6));
++            if strength < 0.03 {
++                continue;
++            }
++            let color =
++                Color32::from_rgba_unmultiplied(0xbf, 0xe0, 0xff, (strength.sqrt() * 95.0) as u8);
++            // A diamond reads as a dot at this size and costs two triangles.
++            let r = 0.9 + 1.3 * strength.sqrt();
++            let first = mesh.vertices.len() as u32;
++            for offset in [vec2(0.0, -r), vec2(r, 0.0), vec2(0.0, r), vec2(-r, 0.0)] {
++                mesh.colored_vertex(at + offset, color);
++            }
++            mesh.add_triangle(first, first + 1, first + 2);
++            mesh.add_triangle(first, first + 2, first + 3);
++        }
++    }
++    let mesh = std::sync::Arc::new(mesh);
++    ui.ctx()
++        .data_mut(|data| data.insert_temp(id, (rect, mesh.clone())));
++    painter.add(Shape::Mesh(mesh));
++}
++
++/// The skin's display face at `size`; other scripts fall back to Inter.
++pub fn title_font(size: f32) -> egui::FontId {
++    egui::FontId::new(size, egui::FontFamily::Name("chrome-title".into()))
++}
++
++/// Recolours laid-out text as metal: white above, sky blue below.
++pub fn shine(galley: &mut std::sync::Arc<egui::Galley>) {
++    let galley = std::sync::Arc::make_mut(galley);
++    for row in &mut galley.rows {
++        let bounds = row.row.visuals.mesh_bounds;
++        let row = std::sync::Arc::make_mut(&mut row.row);
++        for vertex in &mut row.visuals.mesh.vertices {
++            let t = ((vertex.pos.y - bounds.top()) / bounds.height().max(1.0)).clamp(0.0, 1.0);
++            vertex.color = ramp(
++                &[
++                    (0.0, [255, 255, 255]),
++                    (0.3, [255, 255, 255]),
++                    (1.0, [0x7d, 0xb4, 0xff]),
++                ],
++                t,
++            );
++        }
++    }
++}
++
++/// A page title in metal lettering with a blue light behind it.
++pub fn title(ui: &mut egui::Ui, text: &str, size: f32, sense: egui::Sense) -> egui::Response {
++    let mut galley = crate::bidi::layout(
++        ui.painter(),
++        text,
++        crate::theme::bold(size),
++        Color32::WHITE,
++        ui.available_width(),
++        1,
++        Some(crate::bidi::ELLIPSIS),
++    );
++    let (rect, response) = ui.allocate_exact_size(galley.size(), sense);
++    response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Label, true, text));
++    if ui.is_rect_visible(rect) {
++        let at = match galley.job.halign {
++            egui::Align::RIGHT => rect.right_top(),
++            egui::Align::Center => rect.center_top(),
++            _ => rect.min,
++        };
++        ui.painter().galley_with_override_text_color(
++            at + vec2(0.0, 2.5),
++            galley.clone(),
++            Color32::from_rgb(0x0a, 0x1f, 0x8c),
++        );
++        shine(&mut galley);
++        // Drawn twice, a hair apart: Michroma comes in one light weight.
++        ui.painter()
++            .galley(at + vec2(size * 0.018, 0.0), galley.clone(), Color32::WHITE);
++        ui.painter().galley(at, galley, Color32::WHITE);
++    }
++    response
++}
++
++/// A slanted metal plate with a heading on it.
++pub fn plate(ui: &mut egui::Ui, text: &str, sense: egui::Sense) -> egui::Response {
++    const HEIGHT: f32 = 31.0;
++    const SLANT: f32 = 15.0;
++    let galley = crate::bidi::layout(
++        ui.painter(),
++        text,
++        title_font(13.5),
++        NAVY,
++        (ui.available_width() - 60.0).max(40.0),
++        1,
++        Some(crate::bidi::ELLIPSIS),
++    );
++    let (rect, response) =
++        ui.allocate_exact_size(vec2(galley.size().x + 52.0, HEIGHT + 6.0), sense);
++    response.widget_info(|| egui::WidgetInfo::labeled(egui::Role::Label, true, text));
++    if ui.is_rect_visible(rect) {
++        let plate = Rect::from_min_size(rect.min + vec2(0.0, 2.0), vec2(rect.width(), HEIGHT));
++        let painter = ui.painter();
++        let lift = if response.hovered() && sense.senses_click() {
++            0.35
++        } else {
++            0.0
++        };
++        let mut mesh = Mesh::default();
++        let steps = 24;
++        for step in 0..=steps {
++            let t = step as f32 / steps as f32;
++            let y = plate.top() + HEIGHT * t;
++            let color = ramp(&FACE, t).lerp_to_gamma(Color32::WHITE, lift);
++            mesh.colored_vertex(pos2(plate.left(), y), color);
++            mesh.colored_vertex(pos2(plate.right() - SLANT * t, y), color);
++            if step > 0 {
++                let at = 2 * (step - 1) as u32;
++                mesh.add_triangle(at, at + 1, at + 2);
++                mesh.add_triangle(at + 1, at + 3, at + 2);
++            }
++        }
++        painter.add(Shape::mesh(mesh));
++        let outline = vec![
++            plate.left_top(),
++            plate.right_top(),
++            pos2(plate.right() - SLANT, plate.bottom()),
++            plate.left_bottom(),
++        ];
++        painter.add(Shape::closed_line(
++            outline,
++            Stroke::new(1.5, Color32::WHITE),
++        ));
++        // Two slanted bars after the plate, like a turned-up volume.
++        for (index, alpha) in [(0, 220), (1, 120)] {
++            let x = plate.right() + 7.0 + 11.0 * index as f32;
++            painter.add(Shape::convex_polygon(
++                vec![
++                    pos2(x, plate.top()),
++                    pos2(x + 5.0, plate.top()),
++                    pos2(x + 5.0 - SLANT, plate.bottom()),
++                    pos2(x - SLANT, plate.bottom()),
++                ],
++                Color32::from_rgba_unmultiplied(0x8a, 0xb8, 0xff, alpha),
++                Stroke::NONE,
++            ));
++        }
++        let at = pos2(
++            plate.left() + 16.0,
++            plate.center().y - galley.size().y / 2.0 + 0.5,
++        );
++        painter.galley(at, galley, NAVY);
++    }
++    response
++}
++
++/// A glass bead in a metal ring.
++pub fn orb(painter: &egui::Painter, center: Pos2, radius: f32, color: Color32, ring: f32) {
++    let outer = Rect::from_center_size(center, Vec2::splat(radius * 2.0));
++    painter.add(fill(outer, [radius; 4], 1, |_, y| ramp(&FACE, y)));
++    painter.circle_stroke(center, radius, Stroke::new(1.0, RIM));
++    let inner = radius - ring;
++    let bead = Rect::from_center_size(center, Vec2::splat(inner * 2.0));
++    let dark = color.lerp_to_gamma(NAVY, 0.45);
++    let light = color.lerp_to_gamma(Color32::WHITE, 0.55);
++    painter.add(fill(bead, [inner; 4], 1, |_, y| {
++        if y < 0.5 {
++            color.lerp_to_gamma(dark, y * 1.4)
++        } else {
++            dark.lerp_to_gamma(light, (y - 0.5) * 2.0)
++        }
++    }));
++    painter.circle_stroke(center, inner, Stroke::new(1.0, NAVY));
++    if radius > 8.0 {
++        // The reflection over the upper half.
++        let cap = Rect::from_center_size(
++            center - vec2(0.0, inner * 0.46),
++            vec2(inner * 1.45, inner * 0.82),
++        );
++        painter.add(fill(cap, [cap.height() / 2.0; 4], 1, |_, y| {
++            Color32::from_white_alpha((210.0 * (1.0 - y)) as u8 + 15)
++        }));
++    }
++}
++
++/// A glossy pill: metal at rest, blue glass when selected. Returns its ink.
++pub fn pill(painter: &egui::Painter, rect: Rect, selected: bool, hovered: bool) -> Color32 {
++    let r = rect.height() / 2.0;
++    let radii = [r, r, r, r * 0.35];
++    let rect = rect.shrink(1.0);
++    if selected {
++        let lift = if hovered { 0.2 } else { 0.0 };
++        painter.add(fill(rect, radii, 1, |_, y| {
++            ramp(
++                &[
++                    (0.0, [0x8f, 0xb4, 0xff]),
++                    (0.49, [0x1f, 0x4b, 0xe0]),
++                    (0.51, [0x0a, 0x23, 0xa8]),
++                    (1.0, [0x3c, 0x86, 0xff]),
++                ],
++                y,
++            )
++            .lerp_to_gamma(Color32::WHITE, lift)
++        }));
++        edge(painter, rect, radii, 1.5, Color32::WHITE);
++        Color32::WHITE
++    } else {
++        face(painter, rect, radii, if hovered { 0.4 } else { 0.0 });
++        NAVY
++    }
++}
++
++/// A row or tile of blue glass.
++pub fn glass(painter: &egui::Painter, rect: Rect, corner: f32, bright: bool) {
++    let rect = rect.shrink(1.0);
++    let radii = corners(corner);
++    let stops: [(f32, [u8; 3]); 4] = if bright {
++        [
++            (0.0, [0x4f, 0x86, 0xff]),
++            (0.48, [0x1c, 0x46, 0xd8]),
++            (0.52, [0x0e, 0x2b, 0xb0]),
++            (1.0, [0x1f, 0x56, 0xe8]),
++        ]
++    } else {
++        [
++            (0.0, [0x2a, 0x4c, 0xb8]),
++            (0.48, [0x10, 0x28, 0x90]),
++            (0.52, [0x0a, 0x1c, 0x70]),
++            (1.0, [0x0f, 0x2a, 0x94]),
++        ]
++    };
++    painter.add(fill(rect, radii, 1, |_, y| ramp(&stops, y)));
++    let line = if bright {
++        Color32::from_rgb(0xbf, 0xe0, 0xff)
++    } else {
++        Color32::from_rgb(0x4f, 0x74, 0xe0)
++    };
++    edge(painter, rect, radii, 1.2, line);
++}
++
++/// A card's jewel case: metal round dark glass.
++pub fn case(painter: &egui::Painter, rect: Rect) {
++    glow(
++        painter,
++        rect,
++        corners(18.0),
++        26,
++        Color32::from_rgba_unmultiplied(0x4a, 0x9c, 0xff, 130),
++    );
++    metal(painter, rect.shrink(1.0), corners(18.0));
++    let inner = rect.shrink(6.0);
++    screen(painter, inner, corners(13.0));
++}
++
++/// A search field: a screen in a metal ring.
++pub fn field(painter: &egui::Painter, rect: Rect, focused: bool) {
++    let r = rect.height() / 2.0;
++    if focused {
++        glow(
++            painter,
++            rect,
++            [r; 4],
++            14,
++            Color32::from_rgb(0x35, 0xb4, 0xff),
++        );
++    }
++    face(painter, rect, [r, r, r, r * 0.4], 0.0);
++    let inner = rect.shrink(4.0);
++    let r = inner.height() / 2.0;
++    screen(painter, inner, [r, r, r, r * 0.4]);
++}
++
++/// A slider: a lit groove with a metal thumb.
++pub fn slider(painter: &egui::Painter, rect: Rect, value: f32, active: bool) {
++    let groove = Rect::from_center_size(rect.center(), vec2(rect.width(), 7.0));
++    painter.rect_filled(groove, 3.5, DEEP);
++    let x = groove.left() + groove.width() * value.clamp(0.0, 1.0);
++    let lit = Rect::from_min_max(groove.min, pos2(x, groove.max.y)).shrink(1.0);
++    if lit.width() > 2.0 {
++        painter.add(fill(lit, [2.5; 4], 12, |t, y| {
++            let color = Color32::from_rgb(0x1f, 0x56, 0xff)
++                .lerp_to_gamma(Color32::from_rgb(0x6f, 0xe4, 0xff), t);
++            color.lerp_to_gamma(Color32::WHITE, (0.75 - y).max(0.0) * 0.8)
++        }));
++    }
++    painter.rect_stroke(
++        groove,
++        3.5,
++        Stroke::new(1.0, WELL_EDGE),
++        egui::StrokeKind::Outside,
++    );
++    let size = if active {
++        vec2(12.0, 17.0)
++    } else {
++        vec2(10.0, 14.0)
++    };
++    let thumb = Rect::from_center_size(pos2(x, rect.center().y), size);
++    face(painter, thumb, [3.0; 4], if active { 0.35 } else { 0.0 });
++    painter.vline(
++        thumb.center().x,
++        thumb.shrink(4.0).y_range(),
++        Stroke::new(1.0, RIM),
++    );
++}
++
++/// Whether a cover this size is drawn as a disc. Song rows stay square, so
++/// their artwork is still readable.
++pub fn is_disc(rect: Rect, corner: f32) -> bool {
++    on() && rect.width() >= 43.0 && corner < rect.width() / 2.0 - 0.5
++}
++
++/// Draws a cover as a compact disc, with `art` printed on it.
++pub fn disc(ui: &egui::Ui, rect: Rect, art: Option<(egui::TextureId, Rect)>, tone: Color32) {
++    const STEPS: usize = 72;
++    let painter = ui.painter();
++    let center = rect.center();
++    let outer = rect.width() / 2.0 - 0.5;
++    let small = outer < 40.0;
++    let hub = outer * if small { 0.30 } else { 0.27 };
++    let hole = outer * if small { 0.11 } else { 0.095 };
++    let angle = f32::from_bits(ANGLE.load(Ordering::Relaxed));
++    let around = |step: usize| std::f32::consts::TAU * step as f32 / STEPS as f32;
++    let ring = |mesh: &mut Mesh| {
++        for step in 0..STEPS as u32 {
++            let at = step * 2;
++            mesh.add_triangle(at, at + 1, at + 2);
++            mesh.add_triangle(at + 1, at + 3, at + 2);
++        }
++    };
++    // The printed face.
++    let mut mesh = art.map_or_else(Mesh::default, |(texture, _)| Mesh::with_texture(texture));
++    let spin = egui::emath::Rot2::from_angle(-angle);
++    for step in 0..=STEPS {
++        let out = Vec2::angled(around(step));
++        for (radius, shade) in [(hub, 0.75), (outer, 1.0)] {
++            let pos = center + out * radius;
++            match art {
++                Some((_, uv)) => {
++                    let at = spin * (out * (radius / outer) * 0.5) + vec2(0.5, 0.5);
++                    mesh.vertices.push(egui::epaint::Vertex {
++                        pos,
++                        uv: uv.min + at * uv.size(),
++                        color: Color32::WHITE,
++                    });
++                }
++                None => mesh.colored_vertex(pos, tone.lerp_to_gamma(DEEP, 1.0 - shade)),
++            }
++        }
++    }
++    ring(&mut mesh);
++    painter.add(Shape::mesh(mesh));
++    // Light stays where it is while the disc turns under it.
++    let mut light = Mesh::default();
++    for step in 0..=STEPS {
++        let theta = around(step);
++        let beam = |at: f32, tight: i32| (theta - at).cos().abs().powi(tight);
++        let white = 0.60 * beam(-0.95, 34) + 0.22 * beam(-0.45, 60);
++        let hue = (theta * 3.0 / std::f32::consts::TAU).rem_euclid(1.0);
++        let rainbow = Color32::from(egui::ecolor::Hsva::new(hue, 0.75, 1.0, 1.0));
++        let tinge = 0.34 * beam(-0.72, 7);
++        let out = Vec2::angled(theta);
++        for (radius, strength) in [(hub, 0.55), (outer, 1.0)] {
++            let color = rainbow.gamma_multiply(tinge * strength);
++            let shine = Color32::from_white_alpha((white * strength * 255.0) as u8);
++            let add = |a: u8, b: u8| a.saturating_add(b);
++            light.colored_vertex(
++                center + out * radius,
++                Color32::from_rgba_premultiplied(
++                    add(color.r(), shine.r()),
++                    add(color.g(), shine.g()),
++                    add(color.b(), shine.b()),
++                    add(color.a(), shine.a()),
++                ),
++            );
++        }
++    }
++    ring(&mut light);
++    painter.add(Shape::mesh(light));
++    // The clear hub, the hole, and the rims.
++    let band = Rect::from_center_size(center, Vec2::splat(hub * 2.0));
++    painter.add(fill(band, [hub; 4], 1, |_, y| ramp(&FACE, y)));
++    painter.circle_stroke(center, hub, Stroke::new(1.0, RIM));
++    if !small {
++        painter.circle_stroke(center, hub * 0.72, Stroke::new(1.2, RIM));
++        painter.circle_stroke(center, hub * 0.72 - 1.2, Stroke::new(1.0, Color32::WHITE));
++        painter.circle_stroke(
++            center,
++            outer * 0.965,
++            Stroke::new(1.0, Color32::from_white_alpha(70)),
++        );
++    }
++    painter.circle_filled(center, hole, DEEP);
++    painter.circle_stroke(center, hole, Stroke::new(1.0, RIM));
++    let rim = if small { 1.5 } else { 2.5 };
++    painter.circle_stroke(
++        center,
++        outer,
++        Stroke::new(rim, Color32::from_rgb(0xe3, 0xec, 0xfa)),
++    );
++    painter.circle_stroke(center, outer + rim / 2.0, Stroke::new(1.0, RIM));
++}
++
++/// The hue a disc without artwork takes, from what it stands for.
++pub fn tone(seed: &str) -> Color32 {
++    let hash = seed.bytes().fold(7u32, |hash, byte| {
++        hash.wrapping_mul(31).wrapping_add(byte.into())
++    });
++    Color32::from(egui::ecolor::Hsva::new(
++        0.48 + (hash % 100) as f32 / 260.0,
++        0.62,
++        0.95,
++        1.0,
++    ))
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++
++    #[test]
++    fn a_ramp_meets_its_ends() {
++        assert_eq!(ramp(&FACE, 0.0), Color32::WHITE);
++        assert_eq!(ramp(&FACE, 1.0), Color32::from_rgb(0xf3, 0xf8, 0xff));
++        assert_eq!(ramp(&FACE, 9.0), Color32::from_rgb(0xf3, 0xf8, 0xff));
++    }
++
++    #[test]
++    fn a_disc_turns_and_does_not_jump_after_a_pause() {
++        assert!(turned(1.0, 0.03) > 1.0);
++        assert_eq!(turned(1.0, 60.0), turned(1.0, 0.1));
++        assert!(turned(std::f32::consts::TAU - 0.001, 0.1) < 0.1);
++    }
++
++    #[test]
++    fn a_filled_shape_stays_inside_its_rectangle() {
++        let rect = Rect::from_min_size(pos2(10.0, 20.0), vec2(90.0, 30.0));
++        let Shape::Mesh(mesh) = fill(rect, corners(40.0), 4, |_, _| Color32::RED) else {
++            panic!("a mesh");
++        };
++        assert!(mesh.is_valid());
++        assert!(rect.expand(0.01).contains_rect(mesh.calc_bounds()));
++    }
++}
+diff --git a/src/lib.rs b/src/lib.rs
+index 104fb08..9550f84 100644
+--- a/src/lib.rs
++++ b/src/lib.rs
+@@ -10,6 +10,7 @@ pub mod autoscroll;
+ pub mod backend;
+ pub mod bidi;
+ pub mod cast;
++pub mod chrome;
+ pub mod credentials;
+ #[cfg(any(test, feature = "demo"))]
+ pub mod demo;
+diff --git a/src/look.rs b/src/look.rs
+index 900d22e..3ee9434 100644
+--- a/src/look.rs
++++ b/src/look.rs
+@@ -159,6 +159,13 @@ impl ButtonStyle for SoftStyle {
+     fn paint(&self, ui: &egui::Ui, button: &ButtonConfiguration<'_>) {
+         let theme = button.tokens();
+         let state = button.state;
++        if crate::chrome::on() {
++            let ink =
++                crate::chrome::pill(button.painter(), button.rect, state.selected, state.hovered);
++            button.paint_content(ui, ink, false);
++            focus_ring(ui, button);
++            return;
++        }
+         let fill = if state.selected {
+             theme.foreground
+         } else if state.hovered {
+@@ -187,6 +194,20 @@ impl ButtonStyle for SoftStyle {
+     }
+ }
+ 
++/// Disc Menu's pill: blue glass for the primary action, metal otherwise.
++pub struct ChromePill;
++
++impl ButtonStyle for ChromePill {
++    fn paint(&self, ui: &egui::Ui, button: &ButtonConfiguration<'_>) {
++        let primary = button.role == fastframe_ui::ButtonRole::Primary;
++        let ink = crate::chrome::pill(button.painter(), button.rect, primary, button.state.hovered);
++        button.paint_content(ui, ink, false);
++        focus_ring(ui, button);
++    }
++}
++
++pub static CHROME_PILL: ChromePill = ChromePill;
++
+ /// Spotifast's focus ring: the accent, two points out, on any button.
+ fn focus_ring(ui: &egui::Ui, button: &ButtonConfiguration<'_>) {
+     if button.state.focused {
+diff --git a/src/theme.rs b/src/theme.rs
+index c7f7193..9ffcbd9 100644
+--- a/src/theme.rs
++++ b/src/theme.rs
+@@ -304,6 +304,10 @@ pub fn semibold(size: f32) -> egui::FontId {
+ }
+ 
+ pub fn bold(size: f32) -> egui::FontId {
++    if crate::chrome::on() && size >= 17.0 {
++        // Michroma is much wider than Inter.
++        return crate::chrome::title_font(size * 0.74);
++    }
+     fastframe_fonts::Weight::Bold.font_id(size)
+ }
+ 
+@@ -536,6 +540,34 @@ fn install_fonts(ctx: &egui::Context) {
+         .primary(fastframe_fonts::Primary::Inter)
+         .companion("noto_emoji", std::sync::Arc::new(emoji))
+         .definitions();
++    // Disc Menu's titles; what Michroma lacks comes from Inter and its fallbacks.
++    for (name, bytes) in [
++        (
++            "michroma",
++            &include_bytes!("../assets/fonts/Michroma.ttf")[..],
++        ),
++        (
++            "michroma_ext",
++            &include_bytes!("../assets/fonts/MichromaExt.ttf")[..],
++        ),
++    ] {
++        fonts.font_data.insert(
++            name.to_owned(),
++            std::sync::Arc::new(egui::FontData::from_static(bytes)),
++        );
++    }
++    let mut title = vec!["michroma".to_owned(), "michroma_ext".to_owned()];
++    title.extend(
++        fonts
++            .families
++            .get(&bold(17.0).family)
++            .or_else(|| fonts.families.get(&egui::FontFamily::Proportional))
++            .cloned()
++            .unwrap_or_default(),
++    );
++    fonts
++        .families
++        .insert(egui::FontFamily::Name("chrome-title".into()), title);
+     text_rendering().apply_to(&mut fonts);
+     ctx.set_fonts(fonts);
+ }
+@@ -933,8 +965,19 @@ fn paint_circle_button(
+         let grow = if hovered { 1.05 } else { 1.0 };
+         let radius = diameter / 2.0 * grow;
+         let fill = if hovered { fill_hover } else { fill };
+-        ui.painter().circle_filled(rect.center(), radius, fill);
+-        let icon_size = diameter * 0.46;
++        let chrome = crate::chrome::on();
++        let icon_color = if chrome { Color32::WHITE } else { icon_color };
++        if chrome {
++            let glass = if hovered {
++                Color32::from_rgb(0x5a, 0xb4, 0xff)
++            } else {
++                Color32::from_rgb(0x1f, 0x62, 0xff)
++            };
++            crate::chrome::orb(ui.painter(), rect.center(), radius, glass, diameter * 0.085);
++        } else {
++            ui.painter().circle_filled(rect.center(), radius, fill);
++        }
++        let icon_size = diameter * if chrome { 0.42 } else { 0.46 };
+         let offset = play_glyph_offset(icon, icon_size);
+         let icon_rect =
+             egui::Rect::from_center_size(rect.center() + offset, Vec2::splat(icon_size));
+@@ -1007,7 +1050,11 @@ pub fn pill_button(ui: &mut egui::Ui, _palette: &Palette, label: &str, primary:
+         fastframe_ui::Button::new(label)
+             .role(role)
+             .size(fastframe_ui::Size::Medium)
+-            .style(&fastframe_ui::button_styles::Pill),
++            .style(if crate::chrome::on() {
++                &crate::look::CHROME_PILL as &dyn fastframe_ui::ButtonStyle
++            } else {
++                &fastframe_ui::button_styles::Pill
++            }),
+     )
+ }
+ 
+@@ -1101,7 +1148,12 @@ fn soft_button_inner(
+         } else {
+             palette.surface
+         };
+-        ui.painter().rect_filled(rect, rect.height() / 2.0, fill);
++        let color = if crate::chrome::on() {
++            crate::chrome::pill(ui.painter(), rect, active, hovered)
++        } else {
++            ui.painter().rect_filled(rect, rect.height() / 2.0, fill);
++            color
++        };
+         let mut x = rect.left() + padding.x;
+         if let Some(icon) = icon {
+             let icon = if dismiss.is_some() && hovered {
+@@ -1113,7 +1165,12 @@ fn soft_button_inner(
+             x += icon_width;
+         }
+         let pos = egui::pos2(x, rect.center().y - galley.size().y / 2.0);
+-        ui.painter().galley(pos, galley, color);
++        if crate::chrome::on() {
++            ui.painter()
++                .galley_with_override_text_color(pos, galley, color);
++        } else {
++            ui.painter().galley(pos, galley, color);
++        }
+     }
+     focus_ring(ui, &response);
+     if let Some(dismiss) = dismiss {
+@@ -1233,6 +1290,9 @@ fn text_with_sense(
+     sense: Sense,
+ ) -> Response {
+     let text = text.into();
++    if crate::chrome::on() && font.family == egui::FontFamily::Name("chrome-title".into()) {
++        return crate::chrome::title(ui, &text, font.size / 0.74, sense);
++    }
+     if crate::bidi::is_rtl(&text) {
+         // Laid out here so a cut lands at the reading end, on the left.
+         let galley = crate::bidi::layout(
+@@ -1281,6 +1341,13 @@ fn link_with_sense(
+     sense: Sense,
+ ) -> Response {
+     let text = text.into();
++    if crate::chrome::on() && font.family == egui::FontFamily::Name("chrome-title".into()) {
++        let response = crate::chrome::plate(ui, &text, sense);
++        response
++            .widget_info(|| egui::WidgetInfo::labeled(egui::Role::Link, ui.is_enabled(), &text));
++        focus_ring(ui, &response);
++        return response.on_hover_cursor(egui::CursorIcon::PointingHand);
++    }
+     let response = if crate::bidi::is_rtl(&text) {
+         let galley = crate::bidi::layout(
+             ui.painter(),
+@@ -1311,6 +1378,9 @@ fn link_with_sense(
+ }
+ 
+ pub fn section_title(ui: &mut egui::Ui, palette: &Palette, label: &str) -> Response {
++    if crate::chrome::on() {
++        return crate::chrome::plate(ui, label, Sense::hover());
++    }
+     text(ui, label, bold(17.0), palette.text)
+ }
+ 
+diff --git a/src/ui/collection.rs b/src/ui/collection.rs
+index c2566fe..63b1e2c 100644
+--- a/src/ui/collection.rs
++++ b/src/ui/collection.rs
+@@ -1055,6 +1055,10 @@ impl fastframe_ui::TableStyle for SongTableStyle {
+             return;
+         }
+         let palette = &self.palette;
++        if crate::chrome::on() && (row.state.selected || row.state.hovered) {
++            crate::chrome::glass(row.painter(), row.row_rect, 14.0, false);
++            return;
++        }
+         let fill = if row.state.selected {
+             // Neutral, so picking a song does not mark it as playing.
+             palette
+diff --git a/src/ui/friends.rs b/src/ui/friends.rs
+index 77412a0..8f50a94 100644
+--- a/src/ui/friends.rs
++++ b/src/ui/friends.rs
+@@ -36,9 +36,29 @@ pub fn side_panel(app: &mut App, ui: &mut egui::Ui) {
+         .frame(
+             Frame::new()
+                 .fill(palette.panel)
+-                .inner_margin(Margin::symmetric(12, 12)),
++                .inner_margin(if crate::chrome::on() {
++                    Margin {
++                        left: 20,
++                        right: 20,
++                        top: 38,
++                        bottom: 18,
++                    }
++                } else {
++                    Margin::symmetric(12, 12)
++                }),
+         );
+     let response = panel.show(ui, |ui| {
++        if crate::chrome::on() {
++            let inner = ui.max_rect();
++            // The window's own buttons stay clear of the metal.
++            let beneath =
++                super::window_controls_reservation(ui.ctx(), true, false, inner.width()).queue_top;
++            let frame = egui::Rect::from_min_max(
++                inner.min - egui::vec2(20.0, 38.0 - beneath),
++                inner.max + egui::vec2(20.0, 18.0),
++            );
++            crate::chrome::gadget(ui, frame, "FRIENDS");
++        }
+         // The panel sits where the Queue would, under the same controls.
+         let window_controls =
+             super::window_controls_reservation(ui.ctx(), true, false, ui.available_width());
+diff --git a/src/ui/home.rs b/src/ui/home.rs
+index b9def61..55a07cc 100644
+--- a/src/ui/home.rs
++++ b/src/ui/home.rs
+@@ -228,8 +228,13 @@ fn quick_access(app: &mut App, ui: &mut egui::Ui) {
+                     } else {
+                         palette.surface
+                     };
+-                    ui.painter().rect_filled(rect, CornerRadius::same(6), fill);
+-                    let cover = Rect::from_min_size(rect.min, Vec2::splat(TILE_HEIGHT));
++                    let mut cover = Rect::from_min_size(rect.min, Vec2::splat(TILE_HEIGHT));
++                    if crate::chrome::on() {
++                        crate::chrome::glass(ui.painter(), rect, 28.0, hovered);
++                        cover = cover.shrink(5.0);
++                    } else {
++                        ui.painter().rect_filled(rect, CornerRadius::same(6), fill);
++                    }
+                     if *liked {
+                         super::sidebar::liked_cover(ui, cover, 6.0);
+                     } else {
+diff --git a/src/ui/lyrics.rs b/src/ui/lyrics.rs
+index 490484d..d6564e2 100644
+--- a/src/ui/lyrics.rs
++++ b/src/ui/lyrics.rs
+@@ -375,9 +375,34 @@ pub fn side_panel(app: &mut App, ui: &mut egui::Ui) {
+         .frame(
+             Frame::new()
+                 .fill(palette.panel)
+-                .inner_margin(Margin::symmetric(12, 12)),
++                .inner_margin(if crate::chrome::on() {
++                    Margin {
++                        left: 20,
++                        right: 20,
++                        top: 38,
++                        bottom: 18,
++                    }
++                } else {
++                    Margin::symmetric(12, 12)
++                }),
+         );
+     let response = panel.show(ui, |ui| {
++        if crate::chrome::on() {
++            let inner = ui.max_rect();
++            // The window's own buttons stay clear of the metal.
++            let beneath = super::window_controls_reservation(
++                ui.ctx(),
++                app.show_queue_panel,
++                true,
++                inner.width(),
++            )
++            .lyrics_top;
++            let frame = egui::Rect::from_min_max(
++                inner.min - egui::vec2(20.0, 38.0 - beneath),
++                inner.max + egui::vec2(20.0, 18.0),
++            );
++            crate::chrome::gadget(ui, frame, "LYRICS");
++        }
+         let window_controls = super::window_controls_reservation(
+             ui.ctx(),
+             app.show_queue_panel,
+diff --git a/src/ui/mod.rs b/src/ui/mod.rs
+index 7f32d93..c8f62a0 100644
+--- a/src/ui/mod.rs
++++ b/src/ui/mod.rs
+@@ -41,6 +41,12 @@ use crate::theme::{self, Icon};
+ pub fn show(app: &mut App, ui: &mut egui::Ui) {
+     let ctx = ui.ctx().clone();
+     let ctx = &ctx;
++    crate::chrome::begin(
++        ctx,
++        app.settings.custom_theme.as_deref(),
++        app.believed_playing(),
++        app.visualiser_fps(),
++    );
+     keys::handle(app, ctx);
+     for path in winamp::dropped_skins(ctx) {
+         app.actions.push(Action::InstallSkin(path));
+@@ -349,6 +355,9 @@ fn central(app: &mut App, ui: &mut egui::Ui) {
+         .frame(Frame::new().fill(palette.window))
+         .show(ui, |ui| {
+             let rect = ui.max_rect();
++            if crate::chrome::on() {
++                crate::chrome::backdrop(ui, rect);
++            }
+             let page = app.page().clone();
+             let overview = matches!(
+                 page,
+@@ -366,7 +375,10 @@ fn central(app: &mut App, ui: &mut egui::Ui) {
+                 if app.album_pages.get(id).is_some_and(|page| page.prerelease.is_some()));
+             // Countdown pages own their hero gradient. The generic artwork wash
+             // otherwise leaves an unrelated color band behind the search bar.
+-            if !countdown && let Some((top, bottom)) = header_wash(&palette, overview, tint) {
++            if !countdown
++                && !crate::chrome::on()
++                && let Some((top, bottom)) = header_wash(&palette, overview, tint)
++            {
+                 widgets::paint_vertical_gradient(ui, header_rect(rect, scrolled), top, bottom);
+             }
+             ui.spacing_mut().item_spacing = vec2(8.0, 6.0);
+diff --git a/src/ui/player_bar.rs b/src/ui/player_bar.rs
+index 5a5b3f9..94a1e28 100644
+--- a/src/ui/player_bar.rs
++++ b/src/ui/player_bar.rs
+@@ -61,7 +61,13 @@ pub fn show(app: &mut App, ui: &mut egui::Ui) {
+             let now = app.now_playing();
+             // The whole bar, margins included, behind everything else.
+             let behind = rect.expand2(vec2(16.0, 0.0));
+-            if visualizer(app, ui, behind, now.as_ref()) {
++            let chrome = crate::chrome::on();
++            let mut stage = behind;
++            if chrome {
++                let side = (rect.width() * 0.3).clamp(200.0, 420.0);
++                stage = crate::chrome::console(ui, behind, side);
++            }
++            if visualizer(app, ui, stage, now.as_ref()) {
+                 theme::visualiser_frame(ui.ctx(), app.visualiser_fps());
+             }
+             // Its empty space is the visualizer's control, as Winamp's
+@@ -78,11 +84,13 @@ pub fn show(app: &mut App, ui: &mut egui::Ui) {
+             if empty.as_ref().is_some_and(egui::Response::clicked) {
+                 app.actions.push(Action::CyclePlayerBarVis);
+             }
+-            ui.painter().hline(
+-                rect.x_range(),
+-                rect.top() + 0.5,
+-                egui::Stroke::new(1.0, palette.outline),
+-            );
++            if !chrome {
++                ui.painter().hline(
++                    rect.x_range(),
++                    rect.top() + 0.5,
++                    egui::Stroke::new(1.0, palette.outline),
++                );
++            }
+             let width = rect.width();
+             let side = (width * 0.3).clamp(200.0, 420.0);
+             let cy = rect.center().y;
+diff --git a/src/ui/queue.rs b/src/ui/queue.rs
+index b20a278..49e820e 100644
+--- a/src/ui/queue.rs
++++ b/src/ui/queue.rs
+@@ -51,9 +51,29 @@ pub fn side_panel(app: &mut App, ui: &mut egui::Ui) {
+         .frame(
+             Frame::new()
+                 .fill(palette.panel)
+-                .inner_margin(Margin::symmetric(12, 12)),
++                .inner_margin(if crate::chrome::on() {
++                    Margin {
++                        left: 20,
++                        right: 20,
++                        top: 38,
++                        bottom: 18,
++                    }
++                } else {
++                    Margin::symmetric(12, 12)
++                }),
+         );
+     let response = panel.show(ui, |ui| {
++        if crate::chrome::on() {
++            let inner = ui.max_rect();
++            // The window's own buttons stay clear of the metal.
++            let beneath =
++                super::window_controls_reservation(ui.ctx(), true, false, inner.width()).queue_top;
++            let frame = egui::Rect::from_min_max(
++                inner.min - egui::vec2(20.0, 38.0 - beneath),
++                inner.max + egui::vec2(20.0, 18.0),
++            );
++            crate::chrome::gadget(ui, frame, "QUEUE");
++        }
+         let window_controls = super::window_controls_reservation(
+             ui.ctx(),
+             app.show_queue_panel,
+diff --git a/src/ui/sidebar.rs b/src/ui/sidebar.rs
+index 63593d2..7bcb8f7 100644
+--- a/src/ui/sidebar.rs
++++ b/src/ui/sidebar.rs
+@@ -412,7 +412,16 @@ fn sort_menu(app: &mut App, ui: &mut egui::Ui, shelf: Filter, selected: LibraryS
+             egui::RichText::new(label.as_ref()).font(theme::medium(13.0)),
+         )
+         .wrap()
+-        .fill(app.palette.surface)
++        .fill(if crate::chrome::on() {
++            egui::Color32::from_rgb(0x10, 0x28, 0x90)
++        } else {
++            app.palette.surface
++        })
++        .stroke(if crate::chrome::on() {
++            egui::Stroke::new(1.5, app.palette.accent)
++        } else {
++            egui::Stroke::NONE
++        })
+         .corner_radius(12)
+         .min_size(vec2(0.0, 28.0)),
+     );
+@@ -583,13 +592,31 @@ pub fn show(app: &mut App, ui: &mut egui::Ui) {
+         .default_size(app.settings.sidebar_width)
+         .size_range(fit.range.clone())
+         .show_separator_line(false)
+-        .frame(Frame::new().fill(palette.panel).inner_margin(Margin {
+-            left: 12,
+-            right: 8,
+-            top,
+-            bottom: if expanded_art { 0 } else { 8 },
+-        }));
++        .frame(if crate::chrome::on() {
++            Frame::new().inner_margin(Margin {
++                left: 20,
++                right: 16,
++                top: top + 26,
++                bottom: if expanded_art { 8 } else { 14 },
++            })
++        } else {
++            Frame::new().fill(palette.panel).inner_margin(Margin {
++                left: 12,
++                right: 8,
++                top,
++                bottom: if expanded_art { 0 } else { 8 },
++            })
++        });
+     let response = panel.show(ui, |ui| {
++        if crate::chrome::on() {
++            let inner = ui.max_rect();
++            let mut frame = Rect::from_min_max(
++                pos2(inner.left() - 20.0, inner.top() - f32::from(top) - 26.0),
++                pos2(inner.right() + 16.0, ui.clip_rect().bottom()),
++            );
++            frame.min.y += f32::from(top) - 12.0;
++            crate::chrome::gadget(ui, frame, "DISC MENU");
++        }
+         let art_rect = expanded_art.then(|| expanded_art_rect(ui));
+         if let Some(rect) = art_rect.filter(|_| !floating_art) {
+             reserve_expanded_art(ui, rect);
+@@ -1527,7 +1554,9 @@ fn contents(app: &mut App, ui: &mut egui::Ui, grid_art: Option<Rect>) {
+                 // click on it does not also play from the row.
+                 let mut cover_took_click = false;
+                 if ui.is_rect_visible(rect) {
+-                    if active {
++                    if crate::chrome::on() && (active || response.hovered()) {
++                        crate::chrome::glass(ui.painter(), rect, 12.0, false);
++                    } else if active {
+                         ui.painter()
+                             .rect_filled(rect, CornerRadius::same(6), palette.surface);
+                     } else if response.hovered() {
+@@ -2274,11 +2303,26 @@ pub fn liked_cover(ui: &egui::Ui, rect: Rect, radius: f32) {
+             ui.data_mut(|data| data.insert_temp(texture_id, texture.clone()));
+             texture
+         });
+-    egui::Image::new(&texture)
+-        .corner_radius(CornerRadius::same(radius.min(127.0) as u8))
+-        .paint_at(ui, rect);
+-    let size = rect.width() * 0.45;
++    let disc = crate::chrome::is_disc(rect, radius);
++    if disc {
++        let uv = Rect::from_min_max(pos2(0.0, 0.0), pos2(1.0, 1.0));
++        crate::chrome::disc(ui, rect, Some((texture.id(), uv)), egui::Color32::WHITE);
++    } else {
++        egui::Image::new(&texture)
++            .corner_radius(CornerRadius::same(radius.min(127.0) as u8))
++            .paint_at(ui, rect);
++    }
++    let size = rect.width() * if disc { 0.26 } else { 0.45 };
+     let icon_rect = Rect::from_center_size(rect.center(), Vec2::splat(size));
++    if disc {
++        crate::chrome::orb(
++            ui.painter(),
++            rect.center(),
++            rect.width() * 0.24,
++            egui::Color32::from_rgb(0xff, 0x4f, 0xb4),
++            rect.width() * 0.03,
++        );
++    }
+     Icon::HeartFilled
+         .image(egui::Color32::WHITE, size)
+         .paint_at(ui, icon_rect);
+diff --git a/src/ui/topbar.rs b/src/ui/topbar.rs
+index 726fe77..cf63e58 100644
+--- a/src/ui/topbar.rs
++++ b/src/ui/topbar.rs
+@@ -241,8 +241,16 @@ fn nav_button(
+         } else {
+             egui::Color32::from_black_alpha(20)
+         };
+-        ui.painter().circle_filled(rect.center(), 16.0, fill);
+-        let color = if !enabled {
++        let chrome = crate::chrome::on();
++        if chrome {
++            let round = [16.0; 4];
++            crate::chrome::metal(ui.painter(), rect.shrink(1.5), round);
++        } else {
++            ui.painter().circle_filled(rect.center(), 16.0, fill);
++        }
++        let color = if chrome && enabled {
++            crate::chrome::NAVY
++        } else if !enabled {
+             palette.dim
+         } else if response.hovered() || response.has_focus() {
+             palette.text
+diff --git a/src/ui/widgets.rs b/src/ui/widgets.rs
+index fd5f939..7b3e5d8 100644
+--- a/src/ui/widgets.rs
++++ b/src/ui/widgets.rs
+@@ -123,7 +123,10 @@ pub(super) fn paint_cover_with_thumbnail(
+         || sources
+             .thumbnail
+             .is_some_and(|url| paint_cover_url(ui, at(url), art, sources.align_thumbnail));
+-    if !loaded {
++    if !loaded && crate::chrome::is_disc(rect, radius) {
++        let tone = crate::chrome::tone(sources.requested.unwrap_or("disc"));
++        crate::chrome::disc(ui, rect, None, tone);
++    } else if !loaded {
+         let painter = ui.painter();
+         let fill = if palette.dark {
+             palette.surface_hover
+@@ -341,6 +344,10 @@ fn paint_cover_texture(
+         // that same position and holds still when the full cover replaces it.
+         uv.max -= uv.size() / 64.0;
+     }
++    if crate::chrome::is_disc(rect, f32::from(corner.nw)) {
++        crate::chrome::disc(ui, rect, Some((texture.id, uv)), Color32::WHITE);
++        return;
++    }
+     egui::Image::new(texture)
+         .uv(uv)
+         .corner_radius(corner)
+@@ -352,6 +359,11 @@ pub fn paint_shadow(ui: &Ui, palette: &Palette, rect: Rect, radius: f32) {
+     if !palette.dark {
+         return;
+     }
++    let radius = if crate::chrome::on() {
++        rect.width() / 2.0
++    } else {
++        radius
++    };
+     let shadow = egui::epaint::Shadow {
+         offset: [0, 10],
+         blur: 28,
+@@ -3276,7 +3288,11 @@ pub fn card(
+     let mut play = false;
+     if ui.is_rect_visible(rect) {
+         let hovered = ui.rect_contains_pointer(rect);
+-        if hovered {
++        if crate::chrome::on() {
++            if hovered {
++                crate::chrome::case(ui.painter(), rect);
++            }
++        } else if hovered {
+             ui.painter().rect_filled(
+                 rect,
+                 CornerRadius::same(theme::RADIUS),
+@@ -3823,6 +3839,10 @@ pub fn thin_slider_at(
+             || response.has_focus()
+             || response.dragged()
+             || dragging_value.is_some();
++        if crate::chrome::on() {
++            crate::chrome::slider(ui.painter(), rect, shown, active);
++            return event;
++        }
+         let bar = Rect::from_center_size(rect.center(), vec2(rect.width(), 4.0));
+         let track_color = if palette.dark {
+             Color32::from_white_alpha(50)
+@@ -4025,8 +4045,12 @@ pub fn search_field(
+     } else {
+         palette.surface
+     };
+-    ui.painter().rect_filled(rect, height / 2.0, fill);
+-    if has_focus {
++    if crate::chrome::on() {
++        crate::chrome::field(ui.painter(), rect, has_focus);
++    } else {
++        ui.painter().rect_filled(rect, height / 2.0, fill);
++    }
++    if has_focus && !crate::chrome::on() {
+         ui.painter().rect_stroke(
+             rect,
+             height / 2.0,
